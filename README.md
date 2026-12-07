@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/meok-livestock-welfare-transport-mcp -->
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/meok-livestock-welfare-transport-mcp.html)
 
 # meok-livestock-welfare-transport-mcp
 
@@ -54,8 +53,6 @@ This repository's source is MIT-licensed and free to self-host.
 
 ## Buy Pro
 
-
-
 ## Configuration
 
 Add to your `claude_desktop_config.json` (Claude Desktop) or your MCP client config:
@@ -79,7 +76,6 @@ Once configured, ask your assistant, for example:
 - "Use `check_journey_log_long_journey` to …"
 - "Use `check_transporter_authorisation` to …"
 - "Use `check_driver_competence_certificate` to …"
-
 
 <!-- GEO-FOOTER:v1 -->
 
